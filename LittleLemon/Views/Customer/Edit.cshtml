@@ -1,0 +1,58 @@
+﻿@model LittleLemon.Models.Reservation
+@{
+    Layout = "_Layout";
+}
+
+<h2>Edit Reservation</h2>
+
+<form asp-action="Edit" method="post">
+    @Html.AntiForgeryToken()
+    <input type="hidden" asp-for="Id" />
+
+    <div>
+        <label asp-for="CustomerName"></label>
+        <input asp-for="CustomerName" />
+        <span asp-validation-for="CustomerName" class="text-danger"></span>
+    </div>
+
+    <div>
+        <label asp-for="ReservationDateTime">Reservation Time</label>
+        <input asp-for="ReservationDateTime" type="datetime-local" />
+        <span asp-validation-for="ReservationDateTime" class="text-danger"></span>
+    </div>
+
+    <div>
+        <label>Guests</label>
+        <input asp-for="Notes" placeholder="Guests count" />
+    </div>
+
+    <button type="submit" class="btn">Save Changes</button>
+    <a href="@Url.Action("Index")" class="btn btn-secondary">Cancel</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+
+<style>
+    form div {
+        margin-bottom: 10px;
+    }
+
+    .btn {
+        background: #28a745;
+        color: #fff;
+        border: none;
+        padding: 8px 12px;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+
+        .btn:hover {
+            background: #218838;
+        }
+
+    .btn-secondary {
+        background: #6c757d;
+    }
+</style>

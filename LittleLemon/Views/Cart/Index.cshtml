@@ -1,0 +1,64 @@
+﻿@model List<LittleLemon.Models.CartItem>
+@{
+    Layout = "_Layout";
+}
+
+<h2>Your Cart</h2>
+
+@if (!Model.Any())
+{
+    <p>Your cart is empty.</p>
+}
+else
+{
+    <!--
+        fGridView implementation (tabular data -- rows and columns)
+    -->
+    <table class="cart-table">
+        <thead><tr><th>Image</th><th>Name</th><th>Qty</th><th>Price</th><th>Subtotal</th></tr></thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td><img src="@item.ImageUrl" style="width:60px;height:40px;object-fit:cover" /></td>
+                    <td>@item.ProductName</td>
+                    <td>@item.Quantity</td>
+                    <td>$@item.Price</td>
+                    <td>$@(item.Price * item.Quantity)</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <p class="total">Total: $@Model.Sum(i => i.Price * i.Quantity)</p>
+
+    <a asp-controller="Reservation" asp-action="Index" class="btn">Reservation</a>
+
+}
+<style>
+    .cart-table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+        .cart-table td, .cart-table th {
+            padding: 6px;
+            border: 1px solid #eee;
+            text-align: left;
+        }
+
+    .total {
+        font-weight: bold;
+        margin-top: 10px;
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 6px;
+        text-decoration: none;
+        padding: 8px 10px;
+        background: #28a745;
+        color: white;
+        border-radius: 4px;
+    }
+</style>

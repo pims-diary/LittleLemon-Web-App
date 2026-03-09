@@ -1,0 +1,87 @@
+﻿@model LittleLemon.Models.Reservation
+@{
+    Layout = "_Layout";
+    var cartItems = ViewBag.CartItems as List<LittleLemon.Models.CartItem> ?? new List<LittleLemon.Models.CartItem>();
+}
+
+<h2>Reservation</h2>
+
+@if (cartItems.Any())
+{
+    <h3>Your Cart</h3>
+    <table class="cart-table">
+        <thead><tr><th>Image</th><th>Name</th><th>Qty</th><th>Price</th><th>Subtotal</th></tr></thead>
+        <tbody>
+            @foreach (var item in cartItems)
+            {
+                <tr>
+                    <td><img src="@item.ImageUrl" style="width:60px;height:40px;object-fit:cover" /></td>
+                    <td>@item.ProductName</td>
+                    <td>@item.Quantity</td>
+                    <td>$@item.Price</td>
+                    <td>$@(item.Price * item.Quantity)</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <p class="total">Total: $@cartItems.Sum(i => i.Price * i.Quantity)</p>
+}
+else
+{
+    <p><em>No items in cart.</em></p>
+}
+
+<hr />
+
+<h3>Enter Reservation Details</h3>
+
+<form asp-action="Index" method="post">
+    @Html.AntiForgeryToken()
+
+    <div class="form-group">
+        <label asp-for="CustomerName">Customer Name</label>
+        <input asp-for="CustomerName" class="form-control" />
+        <span asp-validation-for="CustomerName" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="ReservationDateTime">Reservation Date & Time</label>
+        <input asp-for="ReservationDateTime" type="datetime-local" class="form-control" />
+        <span asp-validation-for="ReservationDateTime" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label>Number of Guests</label>
+        <input type="number" name="numberOfGuests" min="1" value="2" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn">Confirm Reservation</button>
+</form>
+
+<style>
+    .cart-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+    }
+
+        .cart-table td, .cart-table th {
+            padding: 6px;
+            border: 1px solid #eee;
+            text-align: left;
+        }
+
+    .form-group {
+        margin-bottom: 10px;
+    }
+
+    .btn {
+        background: #28a745;
+        color: white;
+        border: none;
+        padding: 8px 12px;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+</style>

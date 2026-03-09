@@ -1,0 +1,32 @@
+﻿@{
+    Layout = "_Layout";
+}
+
+<h2>Reservation</h2>
+
+<!--
+    FormView implementation
+-->
+<form method="post" action="/Home/ReservationSubmit" id="resForm">
+    <div>
+        <label>Name</label>
+        <input name="name" required />
+    </div>
+    <div>
+        <label>Mobile</label>
+        <input name="mobile" required />
+    </div>
+    <div>
+        <label>Email</label>
+        <input name="email" type="email" required />
+    </div>
+    <div>
+        <label>Date and Time</label>
+        <input name="datetime" type="datetime-local" required />
+    </div>
+    <button type="submit">Submit Reservation</button>
+</form>
+
+<script>
+    // simple validation handled by HTML5; you can add jQuery validate rules if needed
+</script>

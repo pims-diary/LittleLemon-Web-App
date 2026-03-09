@@ -1,0 +1,87 @@
+﻿@model IEnumerable<LittleLemon.Models.Reservation>
+@{
+    Layout = "_Layout";
+}
+
+<h2>Reservation Management</h2>
+
+@if (!Model.Any())
+{
+    <p>No reservations found.</p>
+}
+else
+{
+    <table class="cart-table">
+        <thead>
+            <tr>
+                <th>Customer</th>
+                <th>Date & Time</th>
+                <th>Guests</th>
+                <th>Items</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <!--
+            DataList or ListView implementation (repeated sections for customer reservations)
+        -->
+        <tbody>
+            @foreach (var r in Model)
+            {
+                <tr>
+                    <td>@r.CustomerName</td>
+                    <td>@r.ReservationDateTime.ToString("g")</td>
+                    <td>@r.Notes</td>
+                    <td>
+                        <ul>
+                            @foreach (var item in r.Items)
+                            {
+                                <li>@item.ProductName x @item.Quantity</li>
+                            }
+                        </ul>
+                    </td>
+                    <td>
+                        <a href="@Url.Action("Edit", "Customer", new { id = r.Id })" class="btn-small">Edit</a>
+                        <form asp-action="Delete" asp-controller="Customer" method="post" style="display:inline;">
+                            @Html.AntiForgeryToken()
+                            <input type="hidden" name="id" value="@r.Id" />
+                            <button type="submit" class="btn-small delete">Delete</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+<style>
+    .cart-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+    }
+
+        .cart-table th, .cart-table td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            vertical-align: top;
+        }
+
+    .btn-small {
+        background: #007bff;
+        color: white;
+        padding: 5px 8px;
+        text-decoration: none;
+        border-radius: 4px;
+        font-size: 0.9em;
+    }
+
+        .btn-small.delete {
+            background: #dc3545;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-small:hover {
+            opacity: 0.85;
+        }
+</style>

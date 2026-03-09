@@ -1,0 +1,474 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\data\\filerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\data\\filerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\app_data\\customers.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\app_data\\customers.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\helpers\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\helpers\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:2:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\app_data\\reservations.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:2:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\app_data\\reservations.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:1:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\app_data\\reservations.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:1:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\app_data\\reservations.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\views\\reservation\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\views\\reservation\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\app_data\\products.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\app_data\\products.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\views\\customer\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\views\\customer\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|c:\\users\\admin\\documents\\comp703[webapp]\\assignment1\\littlelemon\\littlelemon\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0BD5DCA-B14C-4E73-A5E6-972CBFD3641F}|LittleLemon\\LittleLemon.csproj|solutionrelative:littlelemon\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Program.cs",
+              "RelativeDocumentMoniker": "LittleLemon\\Program.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Program.cs",
+              "RelativeToolTip": "LittleLemon\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T08:58:43.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "LittleLemon\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Properties\\launchSettings.json",
+              "RelativeToolTip": "LittleLemon\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-28T08:57:30.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FileRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Data\\FileRepository.cs",
+              "RelativeDocumentMoniker": "LittleLemon\\Data\\FileRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Data\\FileRepository.cs",
+              "RelativeToolTip": "LittleLemon\\Data\\FileRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T08:56:21.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "customers.json",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\App_Data\\customers.json",
+              "RelativeDocumentMoniker": "LittleLemon\\App_Data\\customers.json",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\App_Data\\customers.json",
+              "RelativeToolTip": "LittleLemon\\App_Data\\customers.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-28T08:57:23.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\appsettings.json",
+              "RelativeDocumentMoniker": "LittleLemon\\appsettings.json",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\appsettings.json",
+              "RelativeToolTip": "LittleLemon\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-28T08:57:12.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReservationController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Controllers\\ReservationController.cs",
+              "RelativeDocumentMoniker": "LittleLemon\\Controllers\\ReservationController.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Controllers\\ReservationController.cs",
+              "RelativeToolTip": "LittleLemon\\Controllers\\ReservationController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T13:55:40.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SessionExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Helpers\\SessionExtensions.cs",
+              "RelativeDocumentMoniker": "LittleLemon\\Helpers\\SessionExtensions.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Helpers\\SessionExtensions.cs",
+              "RelativeToolTip": "LittleLemon\\Helpers\\SessionExtensions.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T08:56:49.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "LittleLemon\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Models\\Product.cs",
+              "RelativeToolTip": "LittleLemon\\Models\\Product.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T11:19:20.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "LittleLemon\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "LittleLemon\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T08:56:39.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "reservations.json",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\App_Data\\reservations.json",
+              "RelativeDocumentMoniker": "LittleLemon\\App_Data\\reservations.json",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\App_Data\\reservations.json",
+              "RelativeToolTip": "LittleLemon\\App_Data\\reservations.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-27T21:20:57.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "reservations.json",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\App_Data\\reservations.json",
+              "RelativeDocumentMoniker": "LittleLemon\\App_Data\\reservations.json",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\App_Data\\reservations.json",
+              "RelativeToolTip": "LittleLemon\\App_Data\\reservations.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-26T07:46:45.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "LittleLemon\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Models\\Customer.cs",
+              "RelativeToolTip": "LittleLemon\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T11:19:33.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "LittleLemon\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "LittleLemon\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T08:33:45.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Views\\Customer\\Index.cshtml",
+              "RelativeDocumentMoniker": "LittleLemon\\Views\\Customer\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Views\\Customer\\Index.cshtml",
+              "RelativeToolTip": "LittleLemon\\Views\\Customer\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAUwB0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T10:44:06.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "LittleLemon\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Controllers\\CartController.cs",
+              "RelativeToolTip": "LittleLemon\\Controllers\\CartController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAnwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T11:22:21.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "LittleLemon\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "LittleLemon\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T07:36:56.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LittleLemon\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "LittleLemon\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T12:37:17.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Views\\Reservation\\Index.cshtml",
+              "RelativeDocumentMoniker": "LittleLemon\\Views\\Reservation\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Views\\Reservation\\Index.cshtml",
+              "RelativeToolTip": "LittleLemon\\Views\\Reservation\\Index.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAABBwAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T13:53:13.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "LittleLemon\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "LittleLemon\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T07:21:28.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "LittleLemon\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Models\\CartItem.cs",
+              "RelativeToolTip": "LittleLemon\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T06:53:58.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "LittleLemon\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "LittleLemon\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T10:45:34.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "products.json",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\App_Data\\products.json",
+              "RelativeDocumentMoniker": "LittleLemon\\App_Data\\products.json",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\App_Data\\products.json",
+              "RelativeToolTip": "LittleLemon\\App_Data\\products.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-21T13:45:09.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "LittleLemon\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "LittleLemon\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T10:44:41.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "LittleLemon\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "LittleLemon\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAEwAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T10:44:28.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "LittleLemon\\Views\\Home\\Details.cshtml",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "LittleLemon\\Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T10:44:19.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "LittleLemon\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "LittleLemon\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T13:57:50.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Views\\Customer\\Edit.cshtml",
+              "RelativeDocumentMoniker": "LittleLemon\\Views\\Customer\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Views\\Customer\\Edit.cshtml",
+              "RelativeToolTip": "LittleLemon\\Views\\Customer\\Edit.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T10:42:14.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "LittleLemon\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\COMP703[WebApp]\\Assignment1\\LittleLemon\\LittleLemon\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "LittleLemon\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAABBwDEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T07:23:16.037Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

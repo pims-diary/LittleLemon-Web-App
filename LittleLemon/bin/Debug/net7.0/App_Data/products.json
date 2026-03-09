@@ -1,0 +1,26 @@
+[
+  {
+    "Id": "00000000-0000-0000-0000-000000000002",
+    "Name": "Chicken Nuggets",
+    "Category": "snacks",
+    "Description": "Bite-sized breaded chicken.",
+    "Price": 4.20,
+    "ImageUrl": "/images/snacks2.jpg"
+  },
+  {
+    "Id": "00000000-0000-0000-0000-000000000003",
+    "Name": "Spaghetti Bolognese",
+    "Category": "mains",
+    "Description": "Classic pasta with meat sauce.",
+    "Price": 12.5,
+    "ImageUrl": "/images/mains1.jpg"
+  },
+  {
+    "Id": "00000000-0000-0000-0000-000000000004",
+    "Name": "Grilled Salmon",
+    "Category": "mains",
+    "Description": "Served with veggies.",
+    "Price": 16.9,
+    "ImageUrl": "/images/mains2.jpg"
+  }
+]
